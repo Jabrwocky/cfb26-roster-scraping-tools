@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+raw_screenshots/
+stitched_blocks/
+captures/
+bounds.json
+last_completed_team.txt
+crop_calibration_full.png
+crop_calibration_preview.png
+crop_calibration_marked.png
+crop_settings.txt
