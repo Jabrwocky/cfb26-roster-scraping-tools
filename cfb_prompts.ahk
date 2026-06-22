@@ -68,22 +68,22 @@ F12::CopyPrompt(
     "RS`tName`tYear`tPOS`tOVR`tSPD`tACC`tAGI`tCOD`tSTR`tAWR`tCTH`tCIT`tSPC`tSRR`tMRR`tDRR`tRLS`tPBK`tPBP`tPBF`tRBK`tRBP`tRBF`tLBK`tIBL`tCAR`tBTK`tTRK`tSFA`tSPM`tJKM`tJMP`tSTA`tTGH`tINJ"
 )
 
-^; F9: quarterback two-screenshot prompt.
-F9::CopyPrompt(
+; ctrl + F9: quarterback two-screenshot prompt.
+^F9::CopyPrompt(
     "EDGE",
     "Screenshot A columns:`nRS`tName`tYear`tPOS`tOVR`tSPD`tACC`tAGI`tCOD`tSTR`tAWR`tPRC`tPMV`n`nScreenshot B columns:`nPRC`tPMV`tFMV`tBSH`tTAK`tPOW`tPUR`tZCV`tMCV`tCTH`tJMP`tIBL`tSTA`tTGH`tINJ`n`nOverlap note:`nScreenshot B begins by repeating these Screenshot A columns: PRC, PMV. Include them once only, using Screenshot B if different.`n`n",
     "RS`tName`tYear`tPOS`tOVR`tSPD`tACC`tAGI`tCOD`tSTR`tAWR`tPRC`tPMV`tFMV`tBSH`tTAK`tPOW`tPUR`tZCV`tMCV`tCTH`tJMP`tIBL`tSTA`tTGH`tINJ"
 )
 
-^; F10: halfback three-screenshot prompt with overlap handling.
-F10::CopyPrompt(
+; ctrl + F10: halfback three-screenshot prompt with overlap handling.
+^F10::CopyPrompt(
     "MIKE",
     "Screenshot A columns:`nRS`tName`tYear`tPOS`tOVR`tSPD`tACC`tAGI`tCOD`tSTR`tAWR`tPRC`tTAK`n`nScreenshot B columns:`nTAK`tPOW`tBSH`tPMV`tFMV`tPUR`tMCV`tZCV`tPRS`tCTH`tJMP`tIBL`tSTA`tTGH`tINJ`n`nOverlap note:`nScreenshot B begins by repeating Screenshot A column: TAK. Include it once only, using Screenshot B if different.`n`n",
     "RS`tName`tYear`tPOS`tOVR`tSPD`tACC`tAGI`tCOD`tSTR`tAWR`tPRC`tTAK`tPOW`tBSH`tPMV`tFMV`tPUR`tMCV`tZCV`tPRS`tCTH`tJMP`tIBL`tSTA`tTGH`tINJ"
 )
 
-^; F11: wide receiver three-screenshot prompt with overlap handling.
-F11::CopyPrompt(
+; ctrl + F11: wide receiver three-screenshot prompt with overlap handling.
+^F11::CopyPrompt(
     "DB",
     "This applies to CB, FS, or SS.`n`nScreenshot A columns:`nRS`tName`tYear`tPOS`tOVR`tSPD`tACC`tAGI`tCOD`tSTR`tAWR`tPRC`tMCV`n`nScreenshot B columns:`nZCV`tPRS`tCTH`tTAK`tPOW`tPUR`tBSH`tJMP`tCAR`tJKM`tSPM`tSFA`tTRK`tRET`tIBL`n`n",
     "RS`tName`tYear`tPOS`tOVR`tSPD`tACC`tAGI`tCOD`tSTR`tAWR`tPRC`tMCV`tZCV`tPRS`tCTH`tTAK`tPOW`tPUR`tBSH`tJMP`tCAR`tJKM`tSPM`tSFA`tTRK`tRET`tIBL"
